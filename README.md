@@ -164,3 +164,12 @@ The notebook includes reusable functions, explanatory Markdown, code comments an
 The accompanying assignment report discusses benchmark performance, statistical models, feature engineering, foundation models, forecast realism and practical model recommendations.
 
 The overall analysis considers not only forecast accuracy but also interpretability, uncertainty, computational cost and ease of deployment.
+
+## 15. References
+
+- [UCI Household Electricity Dataset](https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption)
+- [Forecasting: Principles and Practice](https://otexts.com/fpp3/)
+- [Statsmodels Documentation](https://www.statsmodels.org/)
+- [XGBoost Documentation](https://xgboost.readthedocs.io/)
+- [Amazon Chronos](https://github.com/amazon-science/chronos-forecasting)
+
