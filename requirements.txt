@@ -1,0 +1,31 @@
+
+# Data processing
+numpy
+pandas
+scipy
+
+# Visualisation
+matplotlib
+seaborn
+
+# Statistical modelling
+statsmodels
+
+# Machine learning
+scikit-learn
+xgboost
+
+# Foundation model
+torch
+transformers
+accelerate
+huggingface-hub
+chronos-forecasting==3.0.0
+
+# Data retrieval and system monitoring
+requests
+psutil
+tqdm
+
+# Notebook environment
+ipython
