@@ -100,4 +100,67 @@ The analysis also considers residual behaviour, prediction intervals, peak-deman
 | Weekly Seasonal Naive | 0.8325 |
 | SARIMA | 0.6310 |
 | SARIMAX | 0.6354 |
-| XGBoost Lags | 0.6473
+| XGBoost Lags | 0.6473 |
+| Chronos-Bolt-Small | 0.6270 |
+
+Weekly seasonal naive was the strongest benchmark, highlighting the importance of weekly household consumption patterns.
+
+Chronos achieved the lowest observed test RMSE. However, its improvement over SARIMA was small, suggesting that simpler statistical models remain competitive for practical forecasting.
+
+## 9. Data Leakage and Forecast Realism
+
+Calendar variables are known in advance, while future measured electrical variables are generally unavailable at the forecast origin.
+
+Models using realised future electrical measurements are therefore treated as conditional forecasts and excluded from the main operational model ranking.
+
+Training, validation and test periods are separated chronologically.
+
+## 10. Repository Structure
+
+The project is organised around a single Google Colab notebook containing the complete analysis, reusable functions, explanations and forecasting results.
+
+The planned repository contents are:
+
+- README.md — project documentation
+- Household_Electricity_Demand_Forecasting.ipynb — main analysis notebook
+- requirements.txt — Python dependencies
+- .gitignore — excluded files
+- Generated outputs — forecasting results, evaluation metrics and figures
+
+Large raw datasets and model checkpoints are not intended to be committed to GitHub.
+
+## 11. Installation and Running the Analysis
+
+The notebook was developed using Google Colab.
+
+The intended execution procedure is:
+
+1. Open the main notebook in Google Colab.
+2. Install the required Python dependencies.
+3. Run the notebook cells in sequential order.
+4. Download and prepare the dataset through the notebook.
+5. Generate the forecasting models, evaluation metrics and figures.
+
+Some statistical model searches and estimation stages may require considerable execution time.
+
+## 12. Outputs
+
+The notebook generates:
+
+- Exploratory analysis and stationarity plots
+- Model selection and validation results
+- Test-period forecasts and accuracy comparisons
+- Residual and forecast error diagnostics
+- Prediction interval analysis
+- Final 24-hour forecasts
+- Comparative model evaluation figures
+
+## 13. Validation and Coding Practices
+
+The notebook includes reusable functions, explanatory Markdown, code comments and validation checks for forecast dimensions, missing values, timestamp alignment and feature availability.
+
+## 14. Discussion and Conclusion
+
+The accompanying assignment report discusses benchmark performance, statistical models, feature engineering, foundation models, forecast realism and practical model recommendations.
+
+The overall analysis considers not only forecast accuracy but also interpretability, uncertainty, computational cost and ease of deployment.
