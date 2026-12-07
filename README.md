@@ -1,4 +1,13 @@
 # Household Electricity Demand Forecasting
+## Download Experimental Outputs
+
+The complete experimental outputs are available in the GitHub release (v1.0.0). The archive contains 329 files, including forecast results, evaluation metrics, diagnostic analyses, prediction intervals and visualisations.
+
+[Download Forecasting Outputs (ZIP)](https://github.com/tssneha31/Household-Electricity-Demand-Forecasting/releases/download/v1.0.0/forecasting_outputs.zip)
+
+[View GitHub Release](https://github.com/tssneha31/Household-Electricity-Demand-Forecasting/releases/tag/v1.0.0)
+
+
 
 ## 1. Project Aim
 
