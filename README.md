@@ -172,4 +172,35 @@ The overall analysis considers not only forecast accuracy but also interpretabil
 - [Statsmodels Documentation](https://www.statsmodels.org/)
 - [XGBoost Documentation](https://xgboost.readthedocs.io/)
 - [Amazon Chronos](https://github.com/amazon-science/chronos-forecasting)
+- ## Running the Forecasting Pipeline
+
+Clone the repository:
+
+```bash
+git clone https://github.com/tssneha31/Household-Electricity-Demand-Forecasting.git
+cd Household-Electricity-Demand-Forecasting
+```
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Execute the pipeline:
+
+```bash
+python run_pipeline.py
+```
+
+The pipeline contains the data preprocessing, model training,
+forecasting and comparative evaluation stages.
+
+Internet access is required for dataset and pretrained model
+downloads. Execution time depends on available computational
+resources.
+
+The pipeline has been syntax-checked, but independent
+end-to-end execution has not yet been verified.
+
 
